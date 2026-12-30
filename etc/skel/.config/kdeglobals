@@ -108,7 +108,7 @@ smallestReadableFont=Product Sans,8,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
 toolBarFont=Product Sans,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
 
 [KDE]
-LookAndFeelPackage=org.yavalinux.catppuccinmocha
+LookAndFeelPackage=org.yavaos.catppuccinmocha
 ShowDeleteCommand=false
 widgetStyle=Breeze
 
