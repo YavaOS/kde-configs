@@ -1,2 +1,5 @@
 [Wallpapers]
 usersWallpapers=/usr/share/wallpapers
+
+[Theme]
+name=default
